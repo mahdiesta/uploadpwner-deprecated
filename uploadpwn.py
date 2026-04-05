@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 """
-UploadPwn v5.0 — Universal File Upload Exploitation Framework
-For authorized penetration testing, CTF, and security research only.
+UploadPwn v5
 
-Like nmap for upload vulns. No AI, no fluff — pure exploitation engine.
 """
 
 import requests, sys, time, base64, threading, argparse, os, re, json, zlib
@@ -70,7 +68,7 @@ BANNER = f"""{C}{BOLD}
  ╚██████╔╝██║     ███████╗╚██████╔╝██║  ██║██████╔╝██║     ╚███╔███╔╝██║ ╚████║
   ╚═════╝ ╚═╝     ╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═════╝ ╚═╝      ╚══╝╚══╝ ╚═╝  ╚═══╝
                                                                     v{__version__}{W}
-{DIM} Universal File Upload Exploitation Framework — github.com/uploadpwn{W}
+{DIM} Universal File Upload Exploitation Framework — https://github.com/xl337x/uploadpwner{W}
 """
 
 
