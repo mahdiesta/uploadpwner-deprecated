@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """
-UploadPwn v5.0 — Universal File Upload Exploitation Framework created by @mahdiesta
-python3 uploadpwn.py -t http://ip:port? --smart --interactive
-Like nmap for upload vulns. No AI, no fluff — pure exploitation engine.
+UploadPwn v5.0 — Universal File Upload Exploitation Framework Created by @mahdiesta
 """
 
 import requests, sys, time, base64, threading, argparse, os, re, json, zlib
