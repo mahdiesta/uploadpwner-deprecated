@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """
-UploadPwn v5.0 — Universal File Upload Exploitation Framework
-For authorized penetration testing, CTF, and security research only.
-
+UploadPwn v5.0 — Universal File Upload Exploitation Framework created by @mahdiesta
+python3 uploadpwn.py -t http://ip:port? --smart --interactive
 Like nmap for upload vulns. No AI, no fluff — pure exploitation engine.
 """
 
