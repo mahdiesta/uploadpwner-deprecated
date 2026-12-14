@@ -68,7 +68,7 @@ BANNER = f"""{C}{BOLD}
  ╚██████╔╝██║     ███████╗╚██████╔╝██║  ██║██████╔╝██║     ╚███╔███╔╝██║ ╚████║
   ╚═════╝ ╚═╝     ╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═════╝ ╚═╝      ╚══╝╚══╝ ╚═╝  ╚═══╝
                                                                     v{__version__}{W}
-{DIM} Universal File Upload Exploitation Framework — https://github.com/xl337x/uploadpwner{W}
+{DIM} Universal File Upload Exploitation Framework — https://github.com/mahdiesta/uploadpwner{W}
 """
 
 
